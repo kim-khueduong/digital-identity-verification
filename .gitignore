@@ -1,0 +1,16 @@
+
+# Round 5 generated files
+src/shared/ca/
+src/shared/trust/
+src/shared/keys/alice_cert.pem
+src/shared/packet.json
+src/mallory/captured_packet.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private keys
+*.pem
+!src/shared/keys/alice_public.pem
+src/bob/seen_nonces.txt
